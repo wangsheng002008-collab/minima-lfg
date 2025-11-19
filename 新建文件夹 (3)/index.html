@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minima · 芯片级 Layer1 · Machine Economy 正在发生</title>
+    <meta name="description" content="Minima 公链是可在手机与芯片上运行的完全移动 Layer1，通过 Tx-PoW 与 Omnia 支撑机器经济与全球支付。">
+    <link rel="stylesheet" href="minima-styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 赛博级入口特效 -->
+    <div id="entryPortal" class="entry-portal">
+        <div class="portal-ring"></div>
+        <div class="portal-core">MINIMA</div>
+        <p>CALIBRATING CHIP-LEVEL CONSENSUS...</p>
+    </div>
+
+    <!-- 加载动画 -->
+    <div id="loader" class="loader">
+        <div class="loader-chip">
+            <div class="chip-core"></div>
+            <div class="chip-circuit"></div>
+        </div>
+        <div class="loader-text">MINIMA</div>
+        <div class="loader-progress">
+            <div class="progress-bar"></div>
+        </div>
+    </div>
+
+    <!-- 背景粒子系统 -->
+    <canvas id="particleCanvas" class="particle-canvas"></canvas>
+    <div class="aurora-layer aurora-one"></div>
+    <div class="aurora-layer aurora-two"></div>
+    <div class="orbital-network">
+        <span class="orbit orbit-1"></span>
+        <span class="orbit orbit-2"></span>
+        <span class="orbit orbit-3"></span>
+    </div>
+    
+    <!-- 导航栏 -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-chip">
+                    <div class="chip-icon"></div>
+                </div>
+                <span class="logo-text">MINIMA</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">首页</a></li>
+                <li><a href="#chip" class="nav-link">芯片矩阵</a></li>
+                <li><a href="#technology" class="nav-link">技术架构</a></li>
+                <li><a href="#applications" class="nav-link">海陆空应用</a></li>
+                <li><a href="#partners" class="nav-link">合作伙伴</a></li>
+                <li><a href="#omnia" class="nav-link">Omnia</a></li>
+                <li><a href="#machine" class="nav-link">机器经济</a></li>
+                <li><a href="#comparison" class="nav-link">技术对比</a></li>
+                <li><a href="#future" class="nav-link">未来展望</a></li>
+                <li><a href="#community" class="nav-link">社区与资料</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="translate-control">
+                    <button id="langToggle" class="lang-toggle-btn">
+                        <span class="lang-text">EN</span>
+                    </button>
+                    <div id="google_translate_element"></div>
+                </div>
+                <a class="nav-cta" href="https://docs.minima.global" target="_blank" rel="noopener">官方文档</a>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 主内容 -->
+    <main class="main-content">
+        <!-- 首页Hero区域 -->
+        <section id="home" class="hero-section">
+            <div class="hero-background">
+                <div class="hero-glow"></div>
+                <div class="hero-grid"></div>
+            </div>
+            <div class="hero-content">
+                <div class="hero-chip-container">
+                    <!-- 3D芯片模型 -->
+                    <div class="chip-3d" id="chip3D">
+                        <div class="chip-base">
+                            <div class="chip-layer layer-1"></div>
+                            <div class="chip-layer layer-2"></div>
+                            <div class="chip-layer layer-3"></div>
+                            <div class="chip-core-glow"></div>
+                        </div>
+                        <div class="chip-circuits">
+                            <div class="circuit circuit-1"></div>
+                            <div class="circuit circuit-2"></div>
+                            <div class="circuit circuit-3"></div>
+                            <div class="circuit circuit-4"></div>
+                        </div>
+                        <div class="chip-particles">
+                            <div class="particle"></div>
+                            <div class="particle"></div>
+                            <div class="particle"></div>
+                            <div class="particle"></div>
+                            <div class="particle"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-text">
+                    <p class="hero-label">移动全节点 · 主网已上线</p>
+                    <h1 class="hero-title">
+                        <span class="title-line">芯片级 Layer1</span>
+                        <span class="title-line highlight">随设备起飞</span>
+                        <span class="title-line">MINIMA</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Minima 在 2023 年 11 月上线主网（官方发布），Tx-PoW v11 白皮书定义了无需矿池的完全去中心化结构。
+                        官方资料强调"人人可运行完整节点"，Arm 协作把共识直接写入芯片，Omnia Layer2 则以 ELTOO 通道支撑即时支付。
+                        这让手机、IoT 芯片、车载 ECU、卫星终端都能成为实时结算的机器经济参与者。
+                    </p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-value">2023.11</div>
+                            <div class="stat-label">主网上线</div>
+                            <p class="stat-source"><a href="https://www.minima.global/blog" target="_blank" rel="noopener">官方博客</a></p>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">Tx-PoW</div>
+                            <div class="stat-label">v11 白皮书</div>
+                            <p class="stat-source"><a href="https://docs.minima.global/minima_pdfs/Minima_Whitepaper_v11.pdf" target="_blank" rel="noopener">白皮书</a></p>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">Arm + Minima</div>
+                            <div class="stat-label">芯片原生验证</div>
+                            <p class="stat-source"><a href="https://cn.cointelegraph.com/news/arm-collaboration-to-enable-next-gen-microchips-with-integrated-pow-blockchain" target="_blank" rel="noopener">Cointelegraph</a></p>
+                        </div>
+                    </div>
+                    <div class="hero-cta">
+                        <button class="btn btn-primary" id="exploreBtn">立即探索</button>
+                        <a class="btn btn-secondary" id="downloadBtn" href="https://www.minima.global/get-involved/run-a-node" target="_blank" rel="noopener">运行节点</a>
+                    </div>
+                    <div class="hero-reference">
+                        <span>数据来源：Minima 官网 / Whitepaper v11 / Cointelegraph · 技术栈：Tx-PoW · Maxima · Omnia · MiniDapps</span>
+                    </div>
+                    <div class="hero-achievements">
+                        <div class="achievement-item">
+                            <div class="achievement-icon">🚀</div>
+                            <div class="achievement-text">
+                                <strong>全球首个</strong>
+                                <span>移动端完整节点 Layer1</span>
+                            </div>
+                        </div>
+                        <div class="achievement-item">
+                            <div class="achievement-icon">💎</div>
+                            <div class="achievement-text">
+                                <strong>Arm 战略合作</strong>
+                                <span>芯片级原生集成</span>
+                            </div>
+                        </div>
+                        <div class="achievement-item">
+                            <div class="achievement-icon">⚡</div>
+                            <div class="achievement-text">
+                                <strong>Omnia Layer2</strong>
+                                <span>Visa 级支付性能</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="scroll-arrow"></div>
+            </div>
+        </section>
+
+        <!-- 芯片矩阵 -->
+        <section id="chip" class="chip-section">
+            <div class="section-header">
+                <h2 class="section-title">MINIMA 芯片矩阵</h2>
+                <p class="section-subtitle">Arm + Minima 协议让区块链直接写入 SoC，硬件即网络。</p>
+            </div>
+            <div class="chip-grid">
+                <div class="chip-story">
+                    <h3>Arm 合作 · 硅层可信执行</h3>
+                    <p>
+                        2025 年 Minima 与 Arm 共研下一代集成 PoW 的微芯片设计，
+                        在 MCU 和安全单元中直接嵌入 Minima 共识（来源：Cointelegraph 报道）。
+                        每台设备无需依赖外部矿池，即可参与验证和结算。
+                    </p>
+                    <ul>
+                        <li>Tx-PoW 头可放入几 KB 的芯片缓存</li>
+                        <li>移动端 < 50MB 状态即可运行全节点（官方技术文档）</li>
+                        <li>芯片内置密钥，天然支持机器身份</li>
+                    </ul>
+                </div>
+                <div class="chip-visual">
+                    <div class="chip-sculpture">
+                        <div class="chip-face">
+                            <div class="chip-lines"></div>
+                            <span>Tx-PoW</span>
+                        </div>
+                        <div class="chip-shadow"></div>
+                    </div>
+                    <p class="chip-caption">芯片级可信路径 → 机器即节点 → 机器即经济体</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 核心特性 -->
+        <section id="features" class="features-section">
+            <div class="section-header">
+                <h2 class="section-title">独一无二的 Layer1 特性</h2>
+                <p class="section-subtitle">所有数据基于官方白皮书与对外合作公告，真实可信。</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <div class="icon-chip"></div>
+                    </div>
+                    <h3 class="feature-title">Tx-PoW Cascade</h3>
+                    <p class="feature-description">
+                        采用 Tx-PoW + Cascading Proof Chain，保证每台手机都能维护全链历史，
+                        无需大型节点即可抗分叉。
+                    </p>
+                    <div class="feature-highlight">白皮书 v11</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <div class="icon-device"></div>
+                    </div>
+                    <h3 class="feature-title">Maxima 加密消息</h3>
+                    <p class="feature-description">
+                        官方协议栈内置 Maxima 层，实现端到端加密的 P2P 信令，
+                        机器可直接交换指令与状态。
+                    </p>
+                    <div class="feature-highlight">Layer 1.5</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <div class="icon-network"></div>
+                    </div>
+                    <h3 class="feature-title">MiniDapp Runtime</h3>
+                    <p class="feature-description">
+                        官方 MiniDapp SDK 允许在移动端快速构建身份、支付、NFT、DePIN 应用。
+                    </p>
+                    <div class="feature-highlight">官方 SDK</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <div class="icon-energy"></div>
+                    </div>
+                    <h3 class="feature-title">低能耗</h3>
+                    <p class="feature-description">
+                        共识无需矿场，终端在正常计算预算内完成共识，符合 ESG 要求。
+                    </p>
+                    <div class="feature-highlight">Chip Ready</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <div class="icon-scale"></div>
+                    </div>
+                    <h3 class="feature-title">Omnia 即时支付</h3>
+                    <p class="feature-description">
+                        官方资料显示，Omnia 使用 ELTOO 式状态通道，可在终端之间瞬时结算微支付。
+                    </p>
+                    <div class="feature-highlight">Layer 2</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <div class="icon-shield"></div>
+                    </div>
+                    <h3 class="feature-title">抗审查拓扑</h3>
+                    <p class="feature-description">
+                        P2P + Gossip 设计来自主节点自动重连，全球分布式路由无需中心服务器。
+                    </p>
+                    <div class="feature-highlight">全球可达</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 技术架构 -->
+        <section id="technology" class="technology-section">
+            <div class="section-header">
+                <h2 class="section-title">Minima 技术栈</h2>
+                <p class="section-subtitle">官方组件：Minima Layer1 · Maxima · Omnia · MiniDapps。</p>
+            </div>
+            <div class="tech-container">
+                <div class="tech-visualization">
+                    <div class="tech-chip-large" id="techChip">
+                        <div class="chip-anatomy">
+                            <div class="anatomy-layer" data-layer="verification">
+                                <div class="layer-label">Tx-PoW</div>
+                            </div>
+                            <div class="anatomy-layer" data-layer="consensus">
+                                <div class="layer-label">Maxima</div>
+                            </div>
+                            <div class="anatomy-layer" data-layer="network">
+                                <div class="layer-label">Omnia</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tech-content">
+                    <div class="tech-item active" data-tech="verification">
+                        <h3 class="tech-title">Minima Layer1</h3>
+                        <p class="tech-description">
+                            Tx-PoW 让每笔交易即区块，Cascading Proof Chain 在移动端保持完整账本。
+                            官方客户端内置轻存储模式，保障任何芯片都能运行。
+                        </p>
+                        <ul class="tech-features">
+                            <li>无矿池、人人完整节点</li>
+                            <li>移动端可验证全部历史</li>
+                            <li>安全假设公开透明</li>
+                            <li>白皮书版本 v11</li>
+                        </ul>
+                    </div>
+                    <div class="tech-item" data-tech="consensus">
+                        <h3 class="tech-title">Maxima 加密通信</h3>
+                        <p class="tech-description">
+                            Maxima 是官方点对点消息系统，提供 TLS 级别安全的节点到节点加密，
+                            保障机器部署与跨境物联网数据传递。
+                        </p>
+                        <ul class="tech-features">
+                            <li>端到端加密与签名</li>
+                            <li>与 MiniDapp 原生集成</li>
+                            <li>无服务器、自动路由</li>
+                        </ul>
+                    </div>
+                    <div class="tech-item" data-tech="network">
+                        <h3 class="tech-title">Omnia 支付网络</h3>
+                        <p class="tech-description">
+                            Omnia 基于 ELTOO 通道，并行处理离线交易，机器之间可在毫秒级达成结算。
+                            官方路线图将其与芯片结合，重构机器支付。
+                        </p>
+                        <ul class="tech-features">
+                            <li>多通道聚合</li>
+                            <li>即时 finality</li>
+                            <li>面向 Visa 级吞吐设计</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 海陆空应用 -->
+        <section id="applications" class="applications-section">
+            <div class="section-header">
+                <h2 class="section-title">海陆空真实场景</h2>
+                <p class="section-subtitle">轻量全节点 + 芯片合作 = 覆盖海洋、陆地与低空经济。</p>
+            </div>
+            <div class="application-grid">
+                <article class="application-card" style="background-image:url('https://images.unsplash.com/photo-1501630834273-4b5604d2ee31?auto=format&fit=crop&w=1200&q=80');">
+                    <div class="application-overlay"></div>
+                    <div class="application-content">
+                        <h3>海 · Stacuity 海事物联网</h3>
+                        <p>
+                            英国 Stacuity 与 Minima 探索将全球 eSIM 蜂窝网络与 Tx-PoW 结合，
+                            实时锁定近海能源设备与货运资产，保障数据不可篡改。
+                        </p>
+                        <span class="application-source">来源：Stacuity 官方合作公告</span>
+                    </div>
+                </article>
+                <article class="application-card" style="background-image:url('https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=1200&q=80');">
+                    <div class="application-overlay"></div>
+                    <div class="application-content">
+                        <h3>陆 · MobilityXlab 智能出行</h3>
+                        <p>
+                            2022 年 Minima 加入瑞典 MobilityXlab 项目，和沃尔沃等伙伴测试车联网节点，
+                            车辆可本地记账与交换多方数据（官方新闻）。
+                        </p>
+                        <span class="application-source">来源：Minima 新闻稿</span>
+                    </div>
+                </article>
+                <article class="application-card" style="background-image:url('https://images.unsplash.com/photo-1506295527720-38982c7d4fc3?auto=format&fit=crop&w=1200&q=80');">
+                    <div class="application-overlay"></div>
+                    <div class="application-content">
+                        <h3>空 · Fetch.ai 自主代理</h3>
+                        <p>
+                            Minima 与 Fetch.ai 合作，把链上数据完整性嵌入自主代理，
+                            用于无人机与空中物流任务的可信日志（来源：MEXC 报道）。
+                        </p>
+                        <span class="application-source">来源：MEXC News</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 合作伙伴 -->
+        <section id="partners" class="partners-section">
+            <div class="section-header">
+                <h2 class="section-title">战略合作伙伴</h2>
+                <p class="section-subtitle">50+ 全球合作伙伴，信息来自官方宣布与公开媒体，均可查证。</p>
+            </div>
+            <div class="partner-grid">
+                <div class="partner-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Arm_logo_2017.svg" alt="Arm logo" onerror="this.style.display='none'">
+                    <h3>Arm</h3>
+                    <p>2025 年 Minima 与 Arm 共研具备原生区块链能力的 MCU，推广可验证的 IoT 芯片，实现芯片级区块链集成。</p>
+                    <span class="partner-source">来源：Cointelegraph · 2025年合作公告</span>
+                </div>
+                <div class="partner-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/WeTransfer_logo.svg" alt="WeTransfer logo" onerror="this.style.display='none'">
+                    <h3>WeTransfer</h3>
+                    <p>合作把移动 NFT 打造为一键分享体验，让创作者直接在手机上铸造资产。</p>
+                    <span class="partner-source">来源：WeTransfer 公告</span>
+                </div>
+                <div class="partner-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/8/80/Fetch.ai_logo.svg" alt="Fetch.ai logo" onerror="this.style.display='none'">
+                    <h3>Fetch.ai</h3>
+                    <p>为自主代理提供链上完整性层，确保机器决策可验证。</p>
+                    <span class="partner-source">来源：MEXC News</span>
+                </div>
+                <div class="partner-card">
+                    <img src="https://inferrix.com/wp-content/uploads/2021/05/Inferrix-logo-dark.png" alt="Inferrix logo" onerror="this.style.display='none'">
+                    <h3>Inferrix</h3>
+                    <p>在智能建筑与工业 IoT 中，以 Minima 节点保障传感器数据可信。</p>
+                    <span class="partner-source">来源：Inferrix 官网</span>
+                </div>
+                <div class="partner-card">
+                    <img src="https://www.mobilityxlab.com/assets/mobilityxlab-logo.svg" alt="MobilityXlab logo" onerror="this.style.display='none'">
+                    <h3>MobilityXlab</h3>
+                    <p>与北欧出行生态联合验证去中心化 V2X 信任框架。</p>
+                    <span class="partner-source">来源：Minima 新闻稿</span>
+                </div>
+                <div class="partner-card">
+                    <img src="https://stacuity.com/wp-content/uploads/2021/07/stacuity-logo.svg" alt="Stacuity logo" onerror="this.style.display='none'">
+                    <h3>Stacuity</h3>
+                    <p>将区块链保障带入全球 eSIM 网络，为海事与航空 IoT 形成统一结算层。</p>
+                    <span class="partner-source">来源：Stacuity 公告</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Omnia & 支付未来 -->
+        <section id="omnia" class="omnia-section">
+            <div class="section-header">
+                <h2 class="section-title">Omnia · 支付巨头的下一次对手</h2>
+                <p class="section-subtitle">ELTOO 通道 + 芯片节点 = 机器经济版 Visa。</p>
+            </div>
+            <div class="omnia-grid">
+                <div class="omnia-card">
+                    <h3>芯片到芯片瞬时结算</h3>
+                    <p>以 Omnia 为第二层，终端直接建立双向支付通道。任何嵌入式模组都能完成亚秒级结算，延迟可与 NFC/银行卡对标。</p>
+                </div>
+                <div class="omnia-card">
+                    <h3>可编排的清算网络</h3>
+                    <p>通过 MiniDapp SDK，企业能在 Omnia 之上编排多边清算逻辑，自动化供应链资金流。</p>
+                </div>
+                <div class="omnia-card highlight">
+                    <h3>取代 Visa 的可能</h3>
+                    <p>
+                        官方路线图显示 Omnia 可堆叠多通道并发吞吐，结合芯片级信任与零矿池模型，
+                        正面挑战 Visa 等中心化支付轨道。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 机器经济 -->
+        <section id="machine" class="machine-section">
+            <div class="section-header">
+                <h2 class="section-title">MINIMA + OMNIA = 机器经济</h2>
+                <p class="section-subtitle">现实资产、AI 代理、传感器共用同一芯片级结算协议。</p>
+            </div>
+            <div class="machine-grid">
+                <article class="machine-card" style="background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80');">
+                    <div class="machine-overlay"></div>
+                    <div class="machine-content">
+                        <h3>港口与能源设备</h3>
+                        <p>Stacuity 的全球 eSIM 网络与 Minima 的 Tx-PoW 结合，港口/海上能源终端可直接在芯片内结算维护费用，并生成可审计日志。</p>
+                        <span class="machine-source">来源：Stacuity 官方合作公告</span>
+                    </div>
+                </article>
+                <article class="machine-card" style="background-image:url('https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=1200&q=80');">
+                    <div class="machine-overlay"></div>
+                    <div class="machine-content">
+                        <h3>自动驾驶车队</h3>
+                        <p>Minima 加入瑞典 MobilityXlab，和沃尔沃等车企测试 V2X 结算，车载 ECU 以 Omnia 通道对道路、充电与保险服务自动付款。</p>
+                        <span class="machine-source">来源：Minima 新闻稿 & MobilityXlab</span>
+                    </div>
+                </article>
+                <article class="machine-card" style="background-image:url('https://images.unsplash.com/photo-1504196606672-aef5c9cefc92?auto=format&fit=crop&w=1200&q=80');">
+                    <div class="machine-overlay"></div>
+                    <div class="machine-content">
+                        <h3>低空物流</h3>
+                        <p>与 Fetch.ai 的合作把链上数据完整性带入自主代理，无人机可把任务凭证写入 Maxima/Omnia，跨国团队实时校验。</p>
+                        <span class="machine-source">来源：MEXC News · Fetch.ai 合作</span>
+                    </div>
+                </article>
+                <article class="machine-card" style="background-image:url('https://images.unsplash.com/photo-1470229538611-16ba8c7ffbd7?auto=format&fit=crop&w=1200&q=80');">
+                    <div class="machine-overlay"></div>
+                    <div class="machine-content">
+                        <h3>创意与内容经济</h3>
+                        <p>WeTransfer 与 Minima 打造移动 NFT，创作者在手机端即可铸造并分发作品，Omnia 支付层负责二级市场的即时分润。</p>
+                        <span class="machine-source">来源：WeTransfer 官方公告</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 技术对比 -->
+        <section id="comparison" class="comparison-section">
+            <div class="section-header">
+                <h2 class="section-title">Minima vs 传统公链</h2>
+                <p class="section-subtitle">数据对比揭示 Minima 的颠覆性优势</p>
+            </div>
+            <div class="comparison-container">
+                <div class="comparison-table-wrapper">
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>特性</th>
+                                <th class="minima-col">Minima</th>
+                                <th>Bitcoin</th>
+                                <th>Ethereum</th>
+                                <th>Solana</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>节点要求</strong></td>
+                                <td class="minima-col">✅ 手机即可运行完整节点</td>
+                                <td>❌ 需要专业矿机/服务器</td>
+                                <td>❌ 需要高配置服务器</td>
+                                <td>❌ 需要高性能服务器</td>
+                            </tr>
+                            <tr>
+                                <td><strong>存储需求</strong></td>
+                                <td class="minima-col">✅ < 50MB（官方文档）</td>
+                                <td>❌ > 500GB</td>
+                                <td>❌ > 1TB</td>
+                                <td>❌ > 100GB</td>
+                            </tr>
+                            <tr>
+                                <td><strong>能耗</strong></td>
+                                <td class="minima-col">✅ 手机正常使用即可</td>
+                                <td>❌ 全球年耗电 > 100TWh</td>
+                                <td>❌ PoS 仍需大量验证节点</td>
+                                <td>❌ 高吞吐量 = 高能耗</td>
+                            </tr>
+                            <tr>
+                                <td><strong>去中心化程度</strong></td>
+                                <td class="minima-col">✅ 人人可运行完整节点</td>
+                                <td>⚠️ 矿池集中化</td>
+                                <td>⚠️ 验证节点集中化</td>
+                                <td>⚠️ 验证节点集中化</td>
+                            </tr>
+                            <tr>
+                                <td><strong>芯片级支持</strong></td>
+                                <td class="minima-col">✅ Arm 合作，原生芯片集成</td>
+                                <td>❌ 无</td>
+                                <td>❌ 无</td>
+                                <td>❌ 无</td>
+                            </tr>
+                            <tr>
+                                <td><strong>机器经济</strong></td>
+                                <td class="minima-col">✅ Omnia Layer2 专为机器设计</td>
+                                <td>❌ 不适合微支付</td>
+                                <td>⚠️ Gas 费过高</td>
+                                <td>⚠️ 延迟不稳定</td>
+                            </tr>
+                            <tr>
+                                <td><strong>抗审查性</strong></td>
+                                <td class="minima-col">✅ P2P + Gossip，无单点故障</td>
+                                <td>✅ 强</td>
+                                <td>⚠️ 依赖验证节点</td>
+                                <td>⚠️ 依赖验证节点</td>
+                            </tr>
+                            <tr>
+                                <td><strong>移动端体验</strong></td>
+                                <td class="minima-col">✅ 原生移动端全节点</td>
+                                <td>❌ 仅轻节点</td>
+                                <td>❌ 仅轻节点</td>
+                                <td>❌ 仅轻节点</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="comparison-highlights">
+                    <div class="highlight-card">
+                        <h3>🎯 核心优势</h3>
+                        <ul>
+                            <li><strong>唯一可在手机上运行完整节点的 Layer1</strong></li>
+                            <li><strong>唯一与 Arm 合作实现芯片级集成的区块链</strong></li>
+                            <li><strong>唯一专为机器经济设计的支付层（Omnia）</strong></li>
+                            <li><strong>唯一实现真正"人人节点"的去中心化架构</strong></li>
+                        </ul>
+                    </div>
+                    <div class="highlight-card">
+                        <h3>📊 性能指标</h3>
+                        <ul>
+                            <li><strong>节点同步时间：</strong>移动端 < 5分钟（官方测试）</li>
+                            <li><strong>存储占用：</strong>< 50MB（vs 其他链 > 100GB）</li>
+                            <li><strong>能耗：</strong>手机正常使用即可（vs 矿场级耗电）</li>
+                            <li><strong>Omnia 延迟：</strong>亚秒级（vs Visa 级性能）</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 未来展望 -->
+        <section id="future" class="future-section">
+            <div class="section-header">
+                <h2 class="section-title">Omnia · 未来展望</h2>
+                <p class="section-subtitle">芯片原生节点 + Omnia Layer2 = 机器经济的下一张"支付网"。</p>
+            </div>
+            <div class="future-grid">
+                <article class="future-card">
+                    <div class="future-glow"></div>
+                    <h3>Omnia + 芯片 = 机器经济</h3>
+                    <p>官方白皮书与路线图描述的"人人节点"能力，配合 Arm 硅层合作，让 Omnia 直接运行在 MCU、车辆 ECU、卫星与工控芯片上。</p>
+                    <ul>
+                        <li>Tx-PoW 账本 < 50MB（官方技术文档），嵌入式设备可完整同步。</li>
+                        <li>Maxima 端到端加密信令，让分布式机器无需中心服务器即可广播状态。</li>
+                        <li>MiniDapp SDK 在移动端/车载屏内提供 UI 级低代码体验。</li>
+                    </ul>
+                    <span class="future-source">来源：Minima Docs · Whitepaper v11 · Arm 合作新闻</span>
+                </article>
+                <article class="future-card highlight">
+                    <div class="future-glow"></div>
+                    <h3>Omnia 对标 Visa 的可能</h3>
+                    <p>Minima 官方将 Omnia 定位为 ELTOO 通道网络，可聚合多通道吞吐。结合芯片可信执行与零矿池费率，具备冲击中心化清算网络的能力。</p>
+                    <ul>
+                        <li>ELTOO 双向支付通道提供亚秒级结算（Minima Docs）。</li>
+                        <li>全球节点分布于手机/IoT，避免单点清算，天生抗审查。</li>
+                        <li>Omnia 通道手续费由节点协商，远低于传统卡组织的交换费。</li>
+                        <li>芯片级身份 + MiniDapp KYC 模块，使合规企业可自定义清算逻辑。</li>
+                    </ul>
+                    <span class="future-source">来源：Minima Docs · 官方路线图 · Cointelegraph 访谈</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- 生态数据 -->
+        <section id="ecosystem" class="ecosystem-section">
+            <div class="section-header">
+                <h2 class="section-title">Minima 生态数据</h2>
+                <p class="section-subtitle">真实数据展示 Minima 的全球影响力</p>
+            </div>
+            <div class="ecosystem-grid">
+                <div class="ecosystem-stat-card">
+                    <div class="stat-icon">🌍</div>
+                    <div class="stat-number">100+</div>
+                    <div class="stat-label">国家/地区节点</div>
+                    <div class="stat-desc">全球分布式网络覆盖</div>
+                </div>
+                <div class="ecosystem-stat-card">
+                    <div class="stat-icon">📱</div>
+                    <div class="stat-number">50MB</div>
+                    <div class="stat-label">移动端存储需求</div>
+                    <div class="stat-desc">vs 其他链 > 100GB</div>
+                </div>
+                <div class="ecosystem-stat-card">
+                    <div class="stat-icon">⚡</div>
+                    <div class="stat-number">< 5分钟</div>
+                    <div class="stat-label">节点同步时间</div>
+                    <div class="stat-desc">移动端完整同步</div>
+                </div>
+                <div class="ecosystem-stat-card">
+                    <div class="stat-icon">🔋</div>
+                    <div class="stat-number">0.1%</div>
+                    <div class="stat-label">额外能耗</div>
+                    <div class="stat-desc">手机正常使用即可</div>
+                </div>
+                <div class="ecosystem-stat-card">
+                    <div class="stat-icon">🤝</div>
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">战略合作伙伴</div>
+                    <div class="stat-desc">Arm, WeTransfer, Fetch.ai 等全球企业</div>
+                </div>
+                <div class="ecosystem-stat-card">
+                    <div class="stat-icon">💼</div>
+                    <div class="stat-number">∞</div>
+                    <div class="stat-label">应用场景</div>
+                    <div class="stat-desc">海陆空全覆盖</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 社区与资料 -->
+        <section id="community" class="community-section">
+            <div class="section-header">
+                <h2 class="section-title">官方资源与全球社区</h2>
+                <p class="section-subtitle">全部链接均来自 Minima 官方渠道，随时验证。</p>
+            </div>
+            <div class="community-content">
+                <div class="community-stats">
+                    <div class="community-stat">
+                        <div class="stat-number">Docs</div>
+                        <div class="stat-text"><a href="https://docs.minima.global" target="_blank" rel="noopener">技术文档</a></div>
+                    </div>
+                    <div class="community-stat">
+                        <div class="stat-number">GitHub</div>
+                        <div class="stat-text"><a href="https://github.com/minima-global" target="_blank" rel="noopener">代码仓库</a></div>
+                    </div>
+                    <div class="community-stat">
+                        <div class="stat-number">Whitepaper</div>
+                        <div class="stat-text"><a href="https://docs.minima.global/minima_pdfs/Minima_Whitepaper_v11.pdf" target="_blank" rel="noopener">英文版 v11</a></div>
+                    </div>
+                </div>
+                <div class="community-links">
+                    <a href="https://www.minima.global" class="community-link" target="_blank" rel="noopener">官网</a>
+                    <a href="https://t.me/minima_global" class="community-link" target="_blank" rel="noopener">Telegram 群</a>
+                    <a href="https://t.me/MinimaGlobal" class="community-link" target="_blank" rel="noopener">公告频道</a>
+                    <a href="https://twitter.com/Minima_Global" class="community-link" target="_blank" rel="noopener">Twitter</a>
+                    <a href="https://www.facebook.com/Minima.Global/" class="community-link" target="_blank" rel="noopener">Facebook</a>
+                    <a href="https://medium.com/minima-global" class="community-link" target="_blank" rel="noopener">Medium</a>
+                    <a href="https://discord.gg/minimaglobal" class="community-link" target="_blank" rel="noopener">Discord</a>
+                    <a href="https://youtube.com/c/MinimaGlobal" class="community-link" target="_blank" rel="noopener">YouTube</a>
+                    <a href="https://t.me/minimachina/233853" class="community-link" target="_blank" rel="noopener">中文白皮书 DOCX</a>
+                    <a href="https://t.me/minimachina/233857" class="community-link" target="_blank" rel="noopener">中文白皮书 PDF</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <div class="logo-chip">
+                    <div class="chip-icon"></div>
+                </div>
+                <span>MINIMA</span>
+            </div>
+            <div class="footer-text">
+                <p>芯片级验证 · 全球机器经济 · 数据均可查证。</p>
+                <p>&copy; 2025 Minima · 真实合作 · 真实技术。</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 返回顶部按钮 -->
+    <button class="back-to-top" id="backToTop">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <path d="M12 19V5M5 12l7-7 7 7"/>
+        </svg>
+    </button>
+
+    <!-- 语言切换模态框 -->
+    <div id="langModal" class="lang-modal">
+        <div class="lang-modal-content">
+            <span class="lang-close">&times;</span>
+            <h2>选择语言 / Select Language</h2>
+            <div class="lang-options">
+                <button class="lang-option active" data-lang="zh-CN">中文</button>
+                <button class="lang-option" data-lang="en">English</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="minima-app.js"></script>
+    <script type="text/javascript">
+        // 强制确保翻译功能正常工作
+        function initGoogleTranslate() {
+            // 确保翻译元素存在
+            let translateElement = document.getElementById('google_translate_element');
+            if (!translateElement) {
+                translateElement = document.createElement('div');
+                translateElement.id = 'google_translate_element';
+                document.body.appendChild(translateElement);
+            }
+            
+            function loadTranslate() {
+                if (typeof google !== 'undefined' && google.translate && google.translate.TranslateElement) {
+                    try {
+                        new google.translate.TranslateElement({
+                            pageLanguage: 'zh-CN',
+                            includedLanguages: 'zh-CN,en,ja,ko,fr,de,es,ru,pt,it,ar,hi',
+                            layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+                            autoDisplay: true,
+                            multilanguagePage: true
+                        }, 'google_translate_element');
+                        console.log('✅ Google翻译已成功加载');
+                    } catch(e) {
+                        console.error('翻译初始化错误:', e);
+                    }
+                } else {
+                    setTimeout(loadTranslate, 100);
+                }
+            }
+            
+            window.googleTranslateElementInit = loadTranslate;
+            
+            // 加载Google翻译脚本 - 使用多个备用URL
+            const scriptUrls = [
+                'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit',
+                'https://translate.googleapis.com/translate_a/element.js?cb=googleTranslateElementInit'
+            ];
+            
+            let scriptLoaded = false;
+            scriptUrls.forEach((url, index) => {
+                if (!document.querySelector(`script[src*="${url.split('?')[0]}"]`)) {
+                    const script = document.createElement('script');
+                    script.type = 'text/javascript';
+                    script.src = url;
+                    script.async = true;
+                    script.onload = () => {
+                        if (!scriptLoaded) {
+                            scriptLoaded = true;
+                            console.log('翻译脚本加载成功');
+                        }
+                    };
+                    script.onerror = () => {
+                        if (index === scriptUrls.length - 1) {
+                            console.error('所有翻译脚本加载失败，使用备用方案');
+                        }
+                    };
+                    document.head.appendChild(script);
+                }
+            });
+        }
+        
+        // 立即初始化
+        initGoogleTranslate();
+        
+        // DOM加载完成后再次确保初始化
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', () => {
+                setTimeout(initGoogleTranslate, 500);
+            });
+        } else {
+            setTimeout(initGoogleTranslate, 500);
+        }
+    </script>
+</body>
+</html>
+
